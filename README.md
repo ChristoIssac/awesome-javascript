@@ -416,6 +416,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [Luckysheet](https://github.com/mengshukeji/Luckysheet) **📦 Archived** - Luckysheet upgraded to Univer.
 * [Jspreadsheet CE](https://github.com/jspreadsheet/ce) **💰 Paid** - A lightweight JavaScript data grid component for creating interactive data grids with advanced spreadsheet controls.
 * [RevoGrid](https://github.com/revolist/revogrid) **💰 Paid** - Powerful virtual data table smartsheet with advanced customization. Best features from excel plus incredible performance.
+* [Syncfusion Spreadsheet](https://www.syncfusion.com/spreadsheet-editor-sdk/javascript-spreadsheet-editor) - Spreadsheet with formulas, formatting and XLSX import and export.
 
 ### Maps
 
