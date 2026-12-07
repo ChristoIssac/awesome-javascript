@@ -727,6 +727,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [popline](https://github.com/kenshin54/popline) - An HTML5 Rich-Text-Editor Toolbar.
 * [Summernote](https://github.com/summernote/summernote) - Super Simple WYSIWYG Editor.
 * [Everright-formEditor](https://github.com/Liberty-liu/Everright-formEditor) - Powerful lowcode|vue form editor,generator,designer,builder library. It provides an easy way to create custom forms.
+* [Syncfusion DOCX Editor](https://www.syncfusion.com/docx-editor-sdk/javascript-docx-editor) - DOCX Editor for creating, editing and viewing Word documents in the browser.
 
 ### Code Highlighting
 
