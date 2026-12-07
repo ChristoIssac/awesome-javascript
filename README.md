@@ -861,6 +861,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 * [Duet Date Picker](https://github.com/duetds/date-picker) **📦 Archived** - An open source version of Duet Design System’s accessible date picker.
 * [tui.calendar](https://github.com/nhn/tui.calendar) **📦 Archived** - A JavaScript calendar that has everything you need.
 * [Schedule-X](https://github.com/schedule-x/schedule-x) **💰 Paid** - JavaScript event calendar. Modern alternative to fullcalendar and react-big-calendar.
+* [Syncfusion Scheduler](https://www.syncfusion.com/scheduler-sdk/javascript-scheduler) - Scheduler with day, week, month, timeline and agenda views, resource grouping and drag-and-drop.
 
 #### Select
 
